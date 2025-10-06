@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  margin-top: 8vh; /* igual a la altura del navbar */
+}
+
+.login-form,
+.mainForm,
+.mainFormFields {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.logo-img {
+  height: 130px;
+  width: 130px;
+}
+
+.round-img {
+  height: 300px;
+  width: 300px;
+  border-radius: 150px;
+  margin-bottom: 2rem;
+}
+
+.simple-form {
+  display: grid;
+  justify-content: center;
+  text-align: center;
+  justify-items: center;
+}
+
+form input[type="text"],
+form input[type="number"],
+input[type="email"],
+input[type="password"],
+textarea,
+.form-sizes {
+  box-sizing: border-box;
+  border-radius: 7px;
+  padding: 12px 20px;
+  margin-bottom: 1rem;
+}
+
+.serv-btn {
+  height: 2rem;
+  width: 14rem;
+  margin: 12px 20px;
+  border-radius: 10px;
+  justify-self: center;
+  font-size: large;
+  font-weight: bold;
+  color: #000;
+  background-color: #cacccc;
+}
+
+.header {
+  display: flex;
+  position: fixed;
+  top: 0;
+}
+
+.logout-btn {
+  height: 2rem;
+  width: fit-content;
+  /* margin: 6px 20px; */
+  border-radius: 10px;
+  justify-self: center;
+  font-size: large;
+  font-weight: bold;
+  color: #000;
+  background-color: #fc7159;
+}
+
+@media only screen and (max-width: 600px) {
+  .round-img {
+    height: 150px;
+    width: 150px;
+    border-radius: 75px;
+  }
+}

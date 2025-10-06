@@ -1,0 +1,23 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "Backend for zero copy's code challenge ",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js --ignore data/users.json",
+    "start": "node src/index.js --ignore data/users.json"
+  },
+  "author": "Andres Jacinto",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "lowdb": "^7.0.1",
+    "nodemon": "^3.1.10",
+    "sweetalert2": "^11.23.0",
+    "uuid": "^13.0.0"
+  }
+}
